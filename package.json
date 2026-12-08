@@ -6,7 +6,7 @@
   "scripts": {
     "postversion": "git push origin --all && git push origin --tags",
     "git-log": "git log --pretty='%cd * %h %s' --date=short",
-    "npm-pack": "npm pack",
+    "npm-pack": "npm pack --dry-run",
     "npm-version-patch": "npm version patch",
     "npm-version-minor": "npm version minor",
     "npm-version": "echo $(which node) $(node --version) && echo $(which npm) $(npm --version)"
