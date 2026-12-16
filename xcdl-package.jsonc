@@ -1,0 +1,24 @@
+{
+  "minimumXpmakeRequired": "0.0.0",
+  "license": "MIT",
+  "copyright": "Copyright (c) 2022-2026 Liviu Ionescu",
+  "description": "SEGGER SystemView",
+  "cdlComponents": [
+    {
+      "id": "xpack-segger.system-view",
+      "display": "SEGGER SystemView",
+      "description": "SEGGER SystemView",
+      "publicIncludeFolders": [
+        "SYSVIEW",
+        "SEGGER",
+        "include"
+      ],
+      "sourceFiles": [
+        "SYSVIEW/SEGGER_SYSVIEW.c",
+        "src/instrumentation-sysview-micro-os-plus-iii.cpp"
+      ],
+      "publicDefines": [],
+      "dependencies": []
+    }
+  ]
+}
