@@ -42,7 +42,7 @@ endif ()
 # -----------------------------------------------------------------------------
 
 if (CMAKE_VERSION VERSION_LESS 3.20)
-  message (FATAL_ERROR "xpack-segger-system-view requires CMake 3.20 or later;"
+  message (FATAL_ERROR "@xpack-segger/system-view requires CMake 3.20 or later;"
                        "found ${CMAKE_VERSION}"
   )
 endif ()
