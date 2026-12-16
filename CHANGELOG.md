@@ -6,8 +6,36 @@ Please check
 [GitHub](https://github.com/xpack-3rd-party/segger-system-view-xpack/issues/)
 and close existing issues and pull requests.
 
+## 2026-12-16
+
+- 45ca8de prepare the next release
+- 861b2ce regenerate top commons
+- aeec64f cmake template: put message() on its own line
+- 7063cb9 package.json: restore the lost metadata
+- 716aeda rename the CMake targets
+- e03f687 regenerate top commons
+
+## 2026-12-11
+
+- 77b39f9 reformat with clang-format
+- a9282af update the copyright notices to 2026
+
+## 2026-12-08
+
+- fac184b package.json: use npm pack --dry-run
+
+## 2025-09-26
+
+- f35a1fc README updates
+- 1613fe7 fix description for file_system::vopen() return
+- 4048181 rename templates
+
 ## 2025-09-24
 
+- 6d52a5e README update
+- 7ea778d move SEGGER_RTT_Conf.h to RTT package
+- e95f7bd 3.60.5-2
+- e3f1803 prepare 3.60.5-2
 * v3.60.5-2 prepared
 * 56315d0 package.json update scripts
 * 7e9dd8c .*ignore files added
