@@ -1,6 +1,6 @@
 {
   "descriptiveName": "SEGGER SystemView",
-  "permalinkName": "system-view",
+  "permalinkName": "segger-system-view-xpack",
   "preferredName": "SEGGER SystemView",
   "clangFormatPatterns": [],
   "githubActionsNodeVersions": [
