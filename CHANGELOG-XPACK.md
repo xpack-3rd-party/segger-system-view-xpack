@@ -6,8 +6,17 @@ Please check
 [GitHub](https://github.com/xpack-3rd-party/segger-system-view-xpack/issues/)
 and close existing issues and pull requests.
 
+## 2026-12-17
+
+- 2fd523c fix the SystemView link and update npm-pack
+- 532c3e8 top-templates.json: set the permalink name
+- 7057f6f regenerate top commons
+- 36f0bc7 regenerate top commons
+
 ## 2026-12-16
 
+- 48f5db0 CHANGELOG: update
+- e968961 regenerate top commons
 - 45ca8de prepare the next release
 - 861b2ce regenerate top commons
 - aeec64f cmake template: put message() on its own line

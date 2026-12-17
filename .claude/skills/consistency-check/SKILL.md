@@ -119,7 +119,7 @@ Stale or incorrect content in:
   tests, scripts, maintenance);
 - `CLAUDE.md`, `.github/copilot-instructions.md`, and the skills in
   `.github/skills/`.
-- `CHANGELOG.md` (releases and dates in order; hashes that exist; the
+- `CHANGELOG-XPACK.md` (releases and dates in order; hashes that exist; the
   `update-changelog` script and its documentation);
 - `package.json` metadata (`description`, `repository`, `bugs`,
   `homepage`, `keywords`, `author`);

@@ -16,6 +16,7 @@
   "githubActionsXpmVersions": [
     "0.23.2"
   ],
+  "isThirdParty": true,
   "skipCiTests": true,
   "skipMeson": true
 }
