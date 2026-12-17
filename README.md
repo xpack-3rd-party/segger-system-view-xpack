@@ -1,7 +1,7 @@
 # An xpm/npm package with the SEGGER SystemView library
 
 This project offers a convenient method for integrating the
-[SEGGER SystemView](https://github.com/SEGGERMicro//SystemView) library
+[SEGGER SystemView](https://github.com/SEGGERMicro/SystemView) library
 into the xpm/npm ecosystem, enabling installation as a package dependency.
 
 The open-source project is hosted on GitHub at
